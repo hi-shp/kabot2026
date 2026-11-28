@@ -1,0 +1,102 @@
+[
+  {
+    "root": "/home/isv/water_trials",
+    "entries": 8355,
+    "bytes": 14449592194
+  },
+  {
+    "root": "/home/isv/ros2_ws/src",
+    "entries": 5117,
+    "bytes": 933058448
+  },
+  {
+    "root": "/home/isv/ros2_ws/install",
+    "entries": 4409,
+    "bytes": 130554646
+  },
+  {
+    "root": "/home/isv/ros2_ws/log",
+    "entries": 2656,
+    "bytes": 60155751
+  },
+  {
+    "root": "/home/isv/.ros/log",
+    "entries": 10849,
+    "bytes": 314930631
+  },
+  {
+    "root": "/home/isv/code_backups",
+    "entries": 4954,
+    "bytes": 466483205
+  },
+  {
+    "root": "/home/isv/boat_firmware",
+    "entries": 34,
+    "bytes": 133129
+  },
+  {
+    "root": "/home/isv/Arduino",
+    "entries": 82,
+    "bytes": 642589
+  },
+  {
+    "root": "/home/isv/bin",
+    "entries": 1,
+    "bytes": 2503
+  },
+  {
+    "root": "/home/isv/water_trial_backups",
+    "entries": 2,
+    "bytes": 6069
+  },
+  {
+    "root": "/home/isv/water_trial_validation",
+    "entries": 5,
+    "bytes": 202301
+  },
+  {
+    "root": "/home/isv/sensor_runtime",
+    "entries": 11,
+    "bytes": 45025
+  },
+  {
+    "root": "/home/isv/rc_log_20261030_005515",
+    "entries": 2,
+    "bytes": 198101
+  },
+  {
+    "root": "/home/isv/shape_docking_red_triangle",
+    "entries": 127,
+    "bytes": 284745
+  },
+  {
+    "root": "/home/isv/shape_course_lidar_imu_20261105_w577p_4h_before_move_20261105_011747",
+    "entries": 192,
+    "bytes": 1090448
+  },
+  {
+    "root": "/home/isv/v3_current.log",
+    "entries": 1,
+    "bytes": 214386
+  },
+  {
+    "root": "/home/isv/esc_minimal_probe.incoming",
+    "entries": 1,
+    "bytes": 1347
+  },
+  {
+    "root": "/dev/shm/kaboat_v3_restart.log",
+    "entries": 1,
+    "bytes": 2971416
+  },
+  {
+    "root": "/dev/shm/kaboat_v3_from_gui.log",
+    "entries": 1,
+    "bytes": 881756
+  },
+  {
+    "root": "/dev/shm/kaboat_v3_viewer.log",
+    "entries": 1,
+    "bytes": 129
+  }
+]

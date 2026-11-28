@@ -1,0 +1,68 @@
+{
+  "format": "WTB1-AES-256-GCM-chunks",
+  "key_location": "Stored separately by the owner",
+  "captured_from": "2026-11-28T04:37:39.454900+00:00",
+  "captured_until": "2026-11-28T04:49:37.369053+00:00",
+  "file_count": 36802,
+  "uncompressed_file_bytes": 16362977362,
+  "encrypted_bytes": 5369640360,
+  "sqlite_snapshots": 41,
+  "verified_file_hashes": true,
+  "parts": [
+    {
+      "name": "jetson-20261128-1330.tar.gz.part001.aes",
+      "bytes": 536870944,
+      "sha256": "7ccd1995a50f4f888f5da4634998f7452f54924773c0f0b7a2c3fb779295565e"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part002.aes",
+      "bytes": 536870944,
+      "sha256": "d32901124b512ee135a7ed913162d94cba79b8993aaaee464d51b37cadff6455"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part003.aes",
+      "bytes": 536870944,
+      "sha256": "951437a73fd89418657ddb2c8ec6056e6018585cfdd731bce43aacd9e54d7880"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part004.aes",
+      "bytes": 536870944,
+      "sha256": "82929d4c2b8772cf1684ad5c821e4e81fd0390829c997eb18ea8164879caaf44"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part005.aes",
+      "bytes": 536870944,
+      "sha256": "765e61e5eb3ade2746910e4577ec8782f1660cfc98867309fc8c714bed3515f1"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part006.aes",
+      "bytes": 536870944,
+      "sha256": "474a3c93e04ad95e721fccd4462f9e10ad7d26f2ea0061fca4ef0e889e3f8cde"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part007.aes",
+      "bytes": 536870944,
+      "sha256": "ac3270e1cc4f22b76f3193f72b750e04307eb9511684ab58779ade7b979ec9d7"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part008.aes",
+      "bytes": 536870944,
+      "sha256": "e08bb044d758ef3bad3a49aac0707eefe2a334d84f1e7e8963302210df44586b"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part009.aes",
+      "bytes": 536870944,
+      "sha256": "2868b8c844ec9673c7262d7ea3776e0f728aeef25cad8961cd165ed1fa954b5a"
+    },
+    {
+      "name": "jetson-20261128-1330.tar.gz.part010.aes",
+      "bytes": 536272472,
+      "sha256": "f09bd6f7b452095bcc867837e7bcf664002582b71a7622809662a934394e0ba8"
+    }
+  ],
+  "supplement_manifest": "supplement.json",
+  "recovered_rotated_segments": 1,
+  "unrecovered_errors": 0,
+  "excluded_entries": 267,
+  "live_capture": true
+}
